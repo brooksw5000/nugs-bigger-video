@@ -5,7 +5,7 @@ A Tampermonkey userscript for [play.nugs.net](https://play.nugs.net). The site's
 ## Install
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/) in your browser.
-2. Open the raw script: **[nugs-bigger-video.user.js](https://raw.githubusercontent.com/brooks-xx/nugs-bigger-video/main/nugs-bigger-video.user.js)**. Tampermonkey shows an install page.
+2. Open the raw script: **[nugs-bigger-video.user.js](https://raw.githubusercontent.com/brooksw5000/nugs-bigger-video/main/nugs-bigger-video.user.js)**. Tampermonkey shows an install page.
 3. Click **Install**, then reload play.nugs.net.
 
 ## Updates
