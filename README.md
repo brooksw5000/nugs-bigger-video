@@ -1,12 +1,12 @@
-# nugs.net – Bigger Video Player
+# nugs.net & LivePhish – Bigger Video Player
 
-A Tampermonkey userscript for [play.nugs.net](https://play.nugs.net). The site's video popup is capped at 70% of the window height. This script lets it fill the full height of the window, keeping the 16:9 shape.
+A Tampermonkey userscript for [play.nugs.net](https://play.nugs.net) and the LivePhish web player at [plus.livephish.com](https://plus.livephish.com). Both sites use the same video popup, which is capped at 70% of the window height. This script lets it fill the full height of the window, keeping the 16:9 shape.
 
 ## Install
 
 1. Install [Tampermonkey](https://www.tampermonkey.net/) in your browser.
 2. Open the raw script: **[nugs-bigger-video.user.js](https://raw.githubusercontent.com/brooksw5000/nugs-bigger-video/main/nugs-bigger-video.user.js)**. Tampermonkey shows an install page.
-3. Click **Install**, then reload play.nugs.net.
+3. Click **Install**, then reload play.nugs.net or plus.livephish.com.
 
 ## Updates
 

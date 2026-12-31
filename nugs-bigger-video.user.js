@@ -1,13 +1,14 @@
 // ==UserScript==
 // @name         nugs.net – Bigger Video Player
 // @namespace    https://github.com/brooks-xx/nugs-bigger-video
-// @version      1.0.1
-// @description  Lets the nugs.net video popup fill the full window height (default is capped at 70%).
+// @version      1.1.0
+// @description  Lets the nugs.net and LivePhish video popup fill the full window height (default is capped at 70%).
 // @homepageURL  https://github.com/brooksw5000/nugs-bigger-video
 // @supportURL   https://github.com/brooksw5000/nugs-bigger-video/issues
 // @updateURL    https://raw.githubusercontent.com/brooksw5000/nugs-bigger-video/main/nugs-bigger-video.user.js
 // @downloadURL  https://raw.githubusercontent.com/brooksw5000/nugs-bigger-video/main/nugs-bigger-video.user.js
 // @match        https://play.nugs.net/*
+// @match        https://plus.livephish.com/*
 // @run-at       document-start
 // @grant        none
 // ==/UserScript==
